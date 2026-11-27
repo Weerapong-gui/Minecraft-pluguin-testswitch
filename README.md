@@ -22,3 +22,7 @@ between the main survival server and an on-demand creative test server.
 ./build.sh /path/to/velocity.jar   # -> build/TestSwitch.jar
 ```
 Copy `build/TestSwitch.jar` into Velocity's `plugins/` folder and restart.
+
+## License
+
+[MIT](LICENSE)
